@@ -1,0 +1,318 @@
+{
+  "publisher": "Caye",
+  "releases": [
+    {
+      "pluginId": "caye.anilist",
+      "name": "AniList",
+      "version": "1.4.1",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.anilist-1.4.1/caye.anilist-1.4.1.zip",
+      "digest": "0734af0fe63ceed6c5d9ed7c5aeec10edd34e64af6878f8f1eecb34fcb67790b",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "Added AniList manga and light novel catalogs, per-kind connection switches and novel list tracking.",
+      "description": "Syncs your anime, manga and light novel lists, progress and ratings with AniList, and finds anime, manga and light novels.",
+      "tags": [
+        "anime",
+        "manga",
+        "novels"
+      ],
+      "capabilities": [
+        "metadata",
+        "integration"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.anilist.svg"
+    },
+    {
+      "pluginId": "caye.subtitles",
+      "name": "Subtitles",
+      "version": "1.0.6",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.subtitles-1.0.6/caye.subtitles-1.0.6.zip",
+      "digest": "bacfdf8ffd7bccdb927a75ad03e6f7e9d62fd198f0ea2f1098ce059bbeac3540",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Searches OpenSubtitles and Wyzie for subtitles and fetches the chosen file.",
+      "tags": [
+        "subtitles"
+      ],
+      "capabilities": [
+        "integration"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.subtitles.svg"
+    },
+    {
+      "pluginId": "caye.stremio",
+      "name": "Stremio add-ons",
+      "version": "1.0.6",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.stremio-1.0.6/caye.stremio-1.0.6.zip",
+      "digest": "f1a2eb732931516feae0fcf04051ef99f34ec9d41f9d5fbebfc08e6ec65dfde6",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "Shows that the add-on needs setup instead of a failure when its address is missing.",
+      "description": "Browses Stremio add-on catalogs and plays their streams and subtitles.",
+      "tags": [
+        "movies",
+        "shows",
+        "stream"
+      ],
+      "capabilities": [
+        "metadata",
+        "source",
+        "integration"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.stremio.png"
+    },
+    {
+      "pluginId": "caye.books",
+      "name": "Books",
+      "version": "1.2.3",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.books-1.2.3/caye.books-1.2.3.zip",
+      "digest": "f82a579ce3ea7a7d146d50ca49cb12ac414bbcc2b4ee5241b1b77b30e4d55b2b",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "Shows book covers that Open Library stores on archive.org.",
+      "description": "Finds books on Open Library and reads public-domain books from Project Gutenberg.",
+      "tags": [
+        "books"
+      ],
+      "capabilities": [
+        "metadata",
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.books.svg"
+    },
+    {
+      "pluginId": "caye.manga",
+      "name": "Manga",
+      "version": "1.2.2",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.manga-1.2.2/caye.manga-1.2.2.zip",
+      "digest": "2a74dcf004a205d0334f178890444200d27816ada40c51851b4ea9e0dabad3a9",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "Removed the built-in AniList catalog so manga can come from AniList or MyAnimeList.",
+      "description": "Lets you keep manga in your library, organized by chapter.",
+      "tags": [
+        "manga"
+      ],
+      "capabilities": [
+        "metadata"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.manga.svg"
+    },
+    {
+      "pluginId": "caye.light-novels",
+      "name": "Light Novels",
+      "version": "1.1.3",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.light-novels-1.1.3/caye.light-novels-1.1.3.zip",
+      "digest": "1f1decba207b65575451929b3b390cff2702521746986905ad23ad666a214d65",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "Removed the built-in AniList catalog so light novels can come from AniList or MyAnimeList.",
+      "description": "Lets you keep light novels in your library, organized by chapter.",
+      "tags": [
+        "novels"
+      ],
+      "capabilities": [
+        "metadata"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.light-novels.svg"
+    },
+    {
+      "pluginId": "caye.iptv-org",
+      "name": "iptv-org Directory",
+      "version": "1.0.4",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.iptv-org-1.0.4/caye.iptv-org-1.0.4.zip",
+      "digest": "0fc8d0dbba0044658d4df5b7f9c033b045f71d1c8153ea8b98ef99c1fb0cab02",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Browses public iptv-org channels by country, category and language and adds them as M3U sources.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "tv"
+      ],
+      "capabilities": [
+        "live",
+        "tool"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.iptv-org.png"
+    },
+    {
+      "pluginId": "caye.myanimelist",
+      "name": "MyAnimeList",
+      "version": "1.2.4",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.myanimelist-1.2.4/caye.myanimelist-1.2.4.zip",
+      "digest": "31b20141e7b23854fc0942f8ef869186f387192d2be7392e5147aecad8af20cd",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "Added MyAnimeList manga and light novel catalogs, split manga and novel tracking, and added media kind switches.",
+      "description": "Finds anime, manga and light novels, and keeps your lists in sync with MyAnimeList.",
+      "tags": [
+        "anime",
+        "manga",
+        "novels"
+      ],
+      "capabilities": [
+        "metadata",
+        "integration"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.myanimelist.svg"
+    },
+    {
+      "pluginId": "caye.simkl",
+      "name": "Simkl",
+      "version": "1.2.3",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.simkl-1.2.3/caye.simkl-1.2.3.zip",
+      "digest": "410ddc17db520375d3025dd89e195e6096a42aa58ebab2082b5b2ebebf2d5baa",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Finds shows, anime and movies, adds Simkl and IMDb scores, and keeps your lists in sync with Simkl.",
+      "tags": [
+        "anime",
+        "movies",
+        "shows"
+      ],
+      "capabilities": [
+        "metadata",
+        "integration"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.simkl.svg"
+    },
+    {
+      "pluginId": "caye.fanarttv",
+      "name": "Fanart.tv",
+      "version": "1.1.1",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.fanarttv-1.1.1/caye.fanarttv-1.1.1.zip",
+      "digest": "c0f73cc5b6cbfd7e35c2483bd75ba5583d4500fe62fb2e0b5667f0b0ec99587e",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Adds high-resolution posters, backgrounds, thumbnails and logos for movies and shows, and artist and album artwork for music, from Fanart.tv.",
+      "tags": [
+        "movies",
+        "shows",
+        "anime",
+        "music"
+      ],
+      "capabilities": [
+        "metadata"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.fanarttv.svg"
+    },
+    {
+      "pluginId": "caye.lastfm",
+      "name": "Last.fm",
+      "version": "1.1.1",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.lastfm-1.1.1/caye.lastfm-1.1.1.zip",
+      "digest": "28cdd8c8b521a50c6c63167800bae66c096dffa127582a6390931c9e5838f723",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Scrobbles plays to your account and adds artist and album supplements when configured with a server connection.",
+      "tags": [
+        "music"
+      ],
+      "capabilities": [
+        "metadata",
+        "tool"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.lastfm.svg"
+    },
+    {
+      "pluginId": "caye.listenbrainz",
+      "name": "ListenBrainz",
+      "version": "1.2.3",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.listenbrainz-1.2.3/caye.listenbrainz-1.2.3.zip",
+      "digest": "3c9655d720997a74696bfb7415bee96c7982d8468205f2cddd8f09c672d92644",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Sends now playing and finished plays to ListenBrainz.",
+      "tags": [
+        "music"
+      ],
+      "capabilities": [
+        "integration",
+        "tool"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.listenbrainz.svg"
+    },
+    {
+      "pluginId": "caye.theaudiodb",
+      "name": "TheAudioDB",
+      "version": "1.0.1",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.theaudiodb-1.0.1/caye.theaudiodb-1.0.1.zip",
+      "digest": "053e047e11c0e57c6fff7fdc4c087177e32b59ae2c45891e5e11e5d2b1e4b2f6",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Adds artist and album artwork, biographies, genres, and community scores from TheAudioDB by MusicBrainz ID.",
+      "tags": [
+        "music"
+      ],
+      "capabilities": [
+        "metadata"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.theaudiodb.svg"
+    },
+    {
+      "pluginId": "caye.debrid",
+      "name": "Debrid services",
+      "version": "1.1.0",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.debrid-1.1.0/caye.debrid-1.1.0.zip",
+      "digest": "0cdcbad7fda88b573887a7f0f5dd49010e39c5147270aa2a95691ed1a653797c",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Streams and downloads torrent releases through TorBox, Real-Debrid and AllDebrid, and streams through Premiumize.",
+      "tags": [
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.debrid.svg"
+    },
+    {
+      "pluginId": "caye.direct",
+      "name": "Direct downloads",
+      "version": "1.0.0",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.direct-1.0.0/caye.direct-1.0.0.zip",
+      "digest": "11b8c5c19c4b835f924a8f769f97d0e69a073c87339535230ab68f97618575fd",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Downloads releases that are plain web links and saves them to your library folders.",
+      "tags": [
+        "direct"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.direct.svg"
+    },
+    {
+      "pluginId": "caye.bootstrapper",
+      "name": "Setup guide",
+      "version": "1.3.0",
+      "url": "https://github.com/5rahim/caye-plugins/releases/download/caye.bootstrapper-1.3.0/caye.bootstrapper-1.3.0.zip",
+      "digest": "c8184aa37e6c992cf1de285a2a2abda4768eeff796e2749a089b4df20c8a9b01",
+      "publisher": "Caye",
+      "sdk": "^1.0.0",
+      "notes": "Guides service setup for TVDB, TMDB, debrid services, AniList and MyAnimeList, and imports Seanime libraries, logins and settings.",
+      "description": "Connect TVDB, TMDB, debrid services, AniList and MyAnimeList. Import libraries, logins and settings from Seanime.",
+      "tags": [
+        "setup",
+        "import"
+      ],
+      "capabilities": [
+        "integration",
+        "tool"
+      ],
+      "icon": "https://raw.githubusercontent.com/5rahim/caye-plugins/main/icons/caye.bootstrapper.svg"
+    }
+  ]
+}
